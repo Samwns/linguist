@@ -5653,6 +5653,16 @@ OCaml:
   - ocamlscript
   tm_scope: source.ocaml
   language_id: 255
+OFS:
+  type: programming
+  color: "#2A0845"
+  extensions:
+  - ".ofs"
+  tm_scope: source.ofs
+  ace_mode: text
+  aliases:
+  - obsidian-fault-script
+  language_id: 396566966
 OMNeT++ MSG:
   type: programming
   extensions:
